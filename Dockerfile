@@ -17,7 +17,7 @@ COPY pkg/ pkg/
 
 RUN make build
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk --update --no-cache add ca-certificates
 
